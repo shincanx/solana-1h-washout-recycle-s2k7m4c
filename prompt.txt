@@ -1,0 +1,9 @@
+Shallow Dip, Deep Washout: Gated Two-Tier Recycle
+BOUNTY: Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid
+Slug: u-bryanphan-solana-1h-bar-paper-1071b92d
+Deadline: 2026-12-24T00:00:00Z. Gratis, GitHub-backed (repo_url+commit_sha wajib). Entry 2 dari maks 3 (kuota made1/3).
+Keadaan: e1 "Capitulation Washout Bounce, Cash When Cold" rank31, net +880,89 USDC, 14 trades, DD 1,99%, 2x-fees +833,55 (grade lokal = server). ZONA BAYAR: rank10 net +1.155,77 (24 trades, DD 1,22%; judulnya breadth washout recycle: 4-of-7 down 5% dip-buy, TP6/SL6), rank1 net +3.142,05 (344 trades, DD 0,32%; SQP schedule with causal dip rider). Target e2: metrik lokal dev net >1.155 (zona bayar), idealnya >1.400, robust di 2x fees dan subperiode; HANYA layak submit kalau jelas lebih baik dari e1 (+880). Kalau iterasi mentok <=~1.000, tetap commit terbaikmu tapi laporkan TIDAK-LAYAK-SUBMIT + tabelnya.
+Suffix: s2k7m4c
+Repo: solana-1h-washout-recycle-s2k7m4c
+Workdir: ~/workspace/makefun/solana-1h-e2-s2k7m4c
+Kitdir: ~/workspace/makefun/solana-1h-e2-s2k7m4c-kit
